@@ -67,7 +67,7 @@ Games marked with an asterisk might need windowing mode changes via commandline 
 
 * Sword Art Online: Fatal Bullet (unclear why, but cutting communication with the internet lets it launch for single player)
 
-# Games that people asked for information on, but are not tested
+## Games that people asked for information on, but are not tested
 
 * Ashes of Creation
 * Audition
@@ -76,3 +76,13 @@ Games marked with an asterisk might need windowing mode changes via commandline 
 * Ironsight
 * Rec Room
 * SWORD ART ONLINE Alicization Lycoris
+
+# Generic list of EAC-infected games
+
+You can find a list of EAC-infected games here:
+
+https://levvvel.com/games-with-kernel-level-anti-cheat-software/
+
+EAC also has a partial list of games that use EAC here:
+
+https://www.easy.ac/en-us/partners/
