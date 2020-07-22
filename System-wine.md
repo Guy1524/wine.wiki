@@ -4,7 +4,7 @@ Installation of wine-eac as your system wine is generally possible. Instructions
 
 These instructions are somewhat rough and will need revisions, so please keep that in mind.
 
-1. Install crossdev.
+1. `sudo emerge crossdev`
 2. Run `crossdev i686-w64-mingw32` as root to install the 32-bit mingw toolchain.
 3. Run `crossdev x86_64-w64-mingw32` as root to install the 64-bit mingw toolchain.
 4. Modify /usr/portage/app-emulation/wine-vanilla/wine-vanilla-9999.ebuild to delete the `wine-5.9-Revert-makedep-Install-also-generated-typelib-for-in.patch` patch.
