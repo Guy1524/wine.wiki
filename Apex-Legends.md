@@ -24,8 +24,16 @@ Kill all wine processes (see above). Provided that everything is at the default 
 This happens sometimes. We don't know what causes it. Kill all wine proceses and try again. Those who hit this usually get it to work after a few tries.
 
 ## Black screen
-See pin for black screen issue. Alternatively, if you use the i3 WM, see this:
+You can generally resolve this by setting `-window -noborder -dev -novid` as your launch options in origin. Not everyone needs it.
+
+Alternatively, if you use the i3 WM, see this:
 https://github.com/lutris/docs/blob/master/Origin.md#blank-window-with-i3-wm
+
+## Poor performance
+
+Origin telemetry will update a XML file with a timestamp every second in a very inefficient way. It can be stopped by removing write permissions. The current method for doing this is to to run `chmod -R a-w ${WINEPREFIX}/drive_c/users/${USER}/Application Data/Origin"`. Make sure to replace the `${WINEPREFIX}` and `${USER}` as appropriate for your installation.
+
+Note that after doing this, you will not be able to update origin settings. If you want to make a change, you would need to reverse it by doing `chmod -R a+w ${WINEPREFIX}/drive_c/users/${USER}/Application Data/Origin"`. Also note that doing this before logged into Origin will prevent Origin from working properly. It causes a white window issue.
 
 ## Some general origin tips can be found here
 https://github.com/lutris/docs/blob/master/Origin.md
