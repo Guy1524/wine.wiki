@@ -51,8 +51,8 @@ It should be possible now to use the built wine directly from these build direct
 If you want to install it to default prefix (`/usr/local`, which can be changed by `--prefix` to `configure`), just run `make install` as root in both build directories. Or you can install it to a custom directory like this (order is important):
 
 ```
-$ mkdir -p ~/wine-dirs/wine32-build && cd ~/wine-dirs/wine32-build && make install DESTDIR="${HOME}/wine-eac"
-$ mkdir -p ~/wine-dirs/wine64-build && cd ~/wine-dirs/wine64-build && make install DESTDIR="${HOME}/wine-eac"
+$ cd ~/wine-dirs/wine32-build && make install DESTDIR="${HOME}/wine-eac"
+$ cd ~/wine-dirs/wine64-build && make install DESTDIR="${HOME}/wine-eac"
 ```
 
 It might be possible to build wine32 using ` gcc-i686-linux-gnu g++-i686-linux-gnu` using cross-compiling instead of gcc-multilib, but from my experience there will be linker issues, and wine configure doesn't provide means to use custom `LD` (like `CC=i686-linux-gnu-gcc CXX=i686-linux-gnu-g++ LD=i686-linux-gnu-ld`) at the moment.
