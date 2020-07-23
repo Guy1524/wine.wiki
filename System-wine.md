@@ -24,7 +24,7 @@ These instructions are somewhat rough and will need revisions, so please keep th
 4. Modify `/usr/portage/app-emulation/wine-vanilla/wine-vanilla-9999.ebuild` to delete the `wine-5.9-Revert-makedep-Install-also-generated-typelib-for-in.patch` patch.
 5. Run `ebuild /usr/portage/app-emulation/wine-vanilla/wine-vanilla-9999.ebuild digest` to make portage happy with the ebuild.
 6. Unmask `app-emulation/wine-vanilla:9999`: `echo 'app-emulation/wine-vanilla:9999 **' | sudo tee -a /etc/portage/package.accept_keywords/wine`
-7. Set `custom-cflags` use flag: `echo 'app-emulation/wine-vanilla:9999 custom-cflags' | sudo tee -a /etc/portage/package.use/wine`
+7. Enable important USE flags: `echo 'app-emulation/wine-vanilla:9999 custom-cflags gstreamer osmesa vkd3d vulkan' | sudo tee -a /etc/portage/package.use/wine`
 8. Make the env directory in case it isn't made `sudo mkdir -p /etc/portage/env`
 9. Make a env file: 
 ```
