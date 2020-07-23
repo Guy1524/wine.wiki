@@ -1,3 +1,17 @@
+# Installing Lutris
+
+Follow instructions for you distribution at https://lutris.net/downloads/
+
+# Distribution provided dependencies
+
+You will also need various 32-bit and 64-bit libraries to be available for the wine runner below to be working correctly. The easiest way to accomplish this is by installing 32-bit and 64-bit wine provided by your distribution. Also make sure you have Vulkan libraries and drivers installed for your GPU, both 32-bit and 64-bit versions.
+
+## Debian / Ubuntu
+
+```sudo apt install wine wine32 vulkan-tool mesa-vulkan-drivers mesa-vulkan-drivers:amd64```
+
+For Nvidia cards, you need `nvidia-vulkan-icd nvidia-vulkan-icd:i386` packages (see https://wiki.debian.org/NvidiaGraphicsDrivers for details), or manually install from upstream (kernel compatibility might vary).
+
 # Installing the runner
 You will need a wine build with lutris support. The latest can be found here:
 
