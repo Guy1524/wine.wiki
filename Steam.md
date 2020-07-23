@@ -1,0 +1,1 @@
+Running the Windows version of Steam in wine has a flickering issue. Switch to small mode to make it usable until the issue is fixed.
