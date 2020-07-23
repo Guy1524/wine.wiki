@@ -9,6 +9,14 @@ https://lutris.net/games/apex-legends/
 6. Use winetricks to install `winhttp`. You right click on the game, select winetricks and follow the menus to install `winhttp`.
 7. Now you may start Apex Legends.
 
+To reduce stutter, you may install a DXVK cache by running the following command:
+
+`wget --no-clobber --directory-prefix="${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex" https://cdn.discordapp.com/attachments/727545817367576646/732107908472635522/r5apex.dxvk-cache`
+
+If you already have a dxvk-cache file, you must remove it prior to running the wget command by doing:
+
+`rm "${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex/r5apex.dxvk-cache"`
+
 # Troubleshooting
 
 ## General
