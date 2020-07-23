@@ -21,11 +21,11 @@ https://dpaste.com/6VK5FTWCX
 
 # Debian / Ubuntu / Mint instructions
 
-The instructions assume using Debian testing or unstable. It might work on Ubuntu, but probably will not (libfreetype-dev:i386 will not install properly, this got fixed in libbrotli-dev 1.0.7-7). Thes instructions will probably work on other Debian-based distros, like Mint, Pop!_OS, Devuan, Siduction or Trisquel.
+The instructions assume using Debian testing or unstable. It might work on Ubuntu, but probably will not (libfreetype-dev:i386 will not install properly, this got fixed in libbrotli-dev 1.0.7-7). These instructions will probably work on other Debian-based distros, like Mint, Pop!_OS, Devuan, Siduction or Trisquel.
 
 First of all, the build instruction below can be sometimes finicky, as sometimes Debian packages do fail to install properly. The official Debian packages for wine are build in a different manner, but it is not easy or quick to setup.
  
-First make sure you have `deb-src` enabled in your apt sources, and multi-arch for i386 enabled (`dpkg --add-architecture i386 && apt update`).
+First make sure you have `deb-src` (like `deb-src http://deb.debian.org/debian/ testing main non-free contrib`, see https://wiki.debian.org/SourcesList for more details) enabled in your apt sources, and multi-arch for i386 enabled (`dpkg --add-architecture i386 && apt update`).
 
 ```
 # This will install most of the compilers, and all build dependencies (headers and libraries) for 64-bit wine.
