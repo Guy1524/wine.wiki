@@ -15,13 +15,11 @@ https://lutris.net/games/apex-legends/
 
 ## Installing DXVK cache file
 
-To reduce stutter, you may install a DXVK cache by running the following command:
+To reduce initial stutter, you may download a DXVK cache file by running the following command:
 
-`wget --no-clobber --directory-prefix="${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex" https://cdn.discordapp.com/attachments/727545817367576646/732107908472635522/r5apex.dxvk-cache`
+`curl https://cdn.discordapp.com/attachments/727545817367576646/732107908472635522/r5apex.dxvk-cache > "${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex/r5apex.dxvk-cache`
 
-If you already have a dxvk-cache file, you must remove it prior to running the wget command by doing:
-
-`rm "${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex/r5apex.dxvk-cache"`
+It is optional. Playing few hours will usually build this cache file for you automatically. A quick way to build it is spectating other players in matches after you are eliminated.
 
 # Troubleshooting
 
