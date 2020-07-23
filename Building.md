@@ -19,9 +19,9 @@ https://github.com/openglfreak/wine/commit/d4c4cb4705ecd71a4265a750fcc57dfe81370
 https://dpaste.com/6VK5FTWCX
 
 
-# Debian / Ubuntu instructions
+# Debian / Ubuntu / Mint instructions
 
-The instructions assume using Debian testing or unstable. It might work on Ubuntu, but probably will not (libfreetype-dev:i386 will not install properly, this got fixed in libbrotli-dev 1.0.7-7).
+The instructions assume using Debian testing or unstable. It might work on Ubuntu, but probably will not (libfreetype-dev:i386 will not install properly, this got fixed in libbrotli-dev 1.0.7-7). Thes instructions will probably work on other Debian-based distros, like Mint, Pop!_OS, Devuan, Siduction or Trisquel.
 
 First of all, the build instruction below can be sometimes finicky, as sometimes Debian packages do fail to install properly. The official Debian packages for wine are build in a different manner, but it is not easy or quick to setup.
  
@@ -44,11 +44,11 @@ $ PKG_CONFIG=/usr/bin/i686-linux-gnu-pkg-config ../../wine-guy1524-eac/configure
 $ make -j$(nproc)
 ```
 
-You can ignore few missing (optional) libraries (like oss, hal, capi, sane, pcamp, cups, ldap, etc) reported by wine32 configure. These are not really needed.
+You can ignore few missing (optional) libraries (like oss, hal, capi, sane, pamp, cups, ldap, etc) reported by wine32 configure. These are not really needed.
 
 It should be possible now to use the built wine directly from these build directories. (Wine is relocalable). If it doesn't work, try using `WINE=` environment variable, to point all binaries and libraries to the build directory. And if needed update `PATH` environment variable.
 
-If you want to install it to default prefix (`/usr/local`, which can be changed by `--prefix` to `configure`), just tun `make install` as root in both build directories. Or you can install it to a custom directory like this (order is important):
+If you want to install it to default prefix (`/usr/local`, which can be changed by `--prefix` to `configure`), just run `make install` as root in both build directories. Or you can install it to a custom directory like this (order is important):
 
 ```
 $ mkdir -p ~/wine-dirs/wine32-build && cd ~/wine-dirs/wine32-build && make install DESTDIR="${HOME}/wine-eac"
