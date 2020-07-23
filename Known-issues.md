@@ -8,5 +8,6 @@ Here is a list of known issues:
 * Wine prefixes on NTFS are broken. (WONTFIX)
 * There is no Proton build available yet.
 * Building without mingw cross compiler toolchains results in broken builds. (tentatively WONTFIX)
+* The tree is based on wine staging 5.5.
 
 Unless the issue is marked WONTFIX, the issue is already known and will be fixed at some point in the future. Note that asking about them will not fix them sooner, so please be patient.
