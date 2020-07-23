@@ -44,7 +44,7 @@ $ PKG_CONFIG=/usr/bin/i686-linux-gnu-pkg-config ../../wine-guy1524-eac/configure
 $ make -j$(nproc)
 ```
 
-You can ignore few missing (optional) libraries (like oss, hal, capi, sane, pamp, cups, ldap, etc) reported by wine32 configure. These are not really needed.
+You can ignore few missing (optional) libraries (like oss, hal, capi, sane, pcap, cups, ldap, etc) reported by wine32 configure. These are not really needed.
 
 It should be possible now to use the built wine directly from these build directories. (Wine is relocalable). If it doesn't work, try using `WINE=` environment variable, to point all binaries and libraries to the build directory. And if needed update `PATH` environment variable.
 
