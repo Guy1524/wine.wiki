@@ -1,7 +1,7 @@
 Installation of wine-eac as your system wine is generally possible.
 
 # General
-It is advisable to install winetricks, to run `wineboot -u` and to run `winetricks dxvk win7 hidewineexports=enable` to setup your prefix after your system wine has been configured to be wine-eac.
+After installing wine-eac as your system wine (as per distribution-specific instructions below), it is advisable to install winetricks, to run `wineboot -u` and to run `winetricks dxvk win7 hidewineexports=enable` to setup your prefix.
 
 ## Steam
 
