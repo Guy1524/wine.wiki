@@ -35,9 +35,6 @@ sudo apt install build-essential mingw-w64 libva-dev libva-dev:i386 binutils-i68
 sudo apt install gcc-multilib
 sudo apt install libx11-dev:i386 libgtk-3-dev:i386 libfreetype-dev:i386 libglu1-mesa-dev:i386 libosmesa6-dev:i386 opencl-c-headers libgnutls28-dev:i386 libncurses-dev:i386 libv4l-dev:i386 libpulse-dev:i386 libudev-dev:i386 libsdl2-dev:i386 libfaudio-dev:i386 libtiff-dev:i386 libjpeg-dev:i386 libpng-dev:i386 libmpg123-dev:i386 libopenal-dev:i386 libvulkan-dev:i386 libvkd3d-dev:i386 libgcrypt20-dev:i386 libxml2-dev:i386 libxslt1-dev:i386 libgst-dev:i386 ocl-icd-opencl-dev:i386
 
-
-# gcc-9-multilib-i686-linux-gnu
-
 $ git clone --single-branch --branch easy-anti-cheat --depth 1000 https://github.com/Guy1524/wine.git ~/wine-guy1524-eac
 $ mkdir -p ~/wine-dirs/wine64-build && cd ~/wine-dirs/wine64-build
 $ ../../wine-guy1524-eac/configure --enable-win64 --disable-tests CFLAGS="-march=native -O2 -ftree-vectorize" CXXFLAGS="-march=native -O2 -ftree-vectorize"
