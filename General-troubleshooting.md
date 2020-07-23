@@ -1,0 +1,1 @@
+Until further notice, please see the Apex Legends page and adapt the instructions there. General troubleshooting instructions will be generalized and placed here in the future.
