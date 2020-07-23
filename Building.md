@@ -8,6 +8,8 @@ This page will be expanded with more detailed instructions in the future.
 
 # Patches
 
+It might be useful to apply patches to the tree to improve things. Useful pages are documented below.
+
 ## Improved EAC load performance
 
 The following patches are known to improve EAC performance:
