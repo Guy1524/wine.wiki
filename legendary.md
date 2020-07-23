@@ -1,4 +1,4 @@
-If you [setup your system wine to be wine-eac](https://github.com/Guy1524/wine/wiki/System-wine), it is fairly straightfoward to use legendary to install and run EAC-infected games from the EGS.
+If you [setup your system wine to be wine-eac](https://github.com/Guy1524/wine/wiki/System-wine), it is fairly straightfoward to use legendary to install and run EAC games from the EGS.
 
 # Troubleshooting
 
