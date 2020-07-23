@@ -7,5 +7,6 @@ Here is a list of known issues:
 * Old Intel CPUs (before Haswell, for example Ivy Bridge and Sandy Bridge) seem to fail due to unimplemented instructions
 * Wine prefixes on NTFS are broken. (WONTFIX)
 * There is no Proton build available yet.
+* Building without mingw cross compiler toolchains results in broken builds. (tentatively WONTFIX)
 
 Unless the issue is marked WONTFIX, the issue is already known and will be fixed at some point in the future. Note that asking about them will not fix them sooner, so please be patient.
