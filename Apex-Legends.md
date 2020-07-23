@@ -4,7 +4,7 @@
 https://lutris.net/games/apex-legends/
 2. When the lutris install script finishes, launch Origin, login and fully install Apex Legends. Do *NOT* start Apex Legends.
 3. Close Origin.
-4. Kill all wine processes (Execute `pkill -9 -f -i '(wine|Processid|\.exe)'` to be sure).
+4. Kill all wine processes
 5. Go back to lutris and go to "Apex Legends" configuration using context menu.
 5. Set `Runner Options` -> `Wine version` to a wine build that has EAC support, such as `lutris-eac-testing-5.5-5-x86_64`. See the lutris page for instructions on how to install it.
 5. Set `Runner Options` -> `Output debugging info` to `Inherit from Environment`
