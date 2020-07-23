@@ -21,7 +21,7 @@ These instructions are somewhat rough and will need revisions, so please keep th
 1. `sudo emerge crossdev`. If you don't have a local overlay, you will need to make one. https://wiki.gentoo.org/wiki/Custom_repository
 2. Run `sudo crossdev i686-w64-mingw32` to install the 32-bit mingw toolchain.
 3. Run `sudo crossdev x86_64-w64-mingw32` to install the 64-bit mingw toolchain.
-4. Modify `/usr/portage/app-emulation/wine-vanilla/wine-vanilla-9999.ebuild` to delete the `wine-5.9-Revert-makedep-Install-also-generated-typelib-for-in.patch` patch.
+4. Modify `/var/db/repos/gentoo/app-emulation/wine-vanilla/wine-vanilla-9999.ebuild` to delete the `wine-5.9-Revert-makedep-Install-also-generated-typelib-for-in.patch` patch. Note that `/var/db/repos/gentoo` is `/user/portage` on older installs.
 5. Run `ebuild /usr/portage/app-emulation/wine-vanilla/wine-vanilla-9999.ebuild digest` to make portage happy with the ebuild.
 6. Unmask `app-emulation/wine-vanilla:9999`: `echo 'app-emulation/wine-vanilla:9999 **' | sudo tee -a /etc/portage/package.accept_keywords/wine`
 7. Enable important USE flags: `echo 'app-emulation/wine-vanilla:9999 custom-cflags gstreamer osmesa vkd3d vulkan' | sudo tee -a /etc/portage/package.use/wine`
