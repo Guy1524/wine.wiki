@@ -33,7 +33,7 @@ If you still experience issues, reboot your computer to really start clean with 
 Provided that you installed things at their default locations, interesting log files can be found at `"${HOME}/Games/apex-legends/drive_c/users/richard/Application Data/EasyAntiCheat/gamelauncher.log"` and `"${HOME}/Games/apex-legends/drive_c/users/richard/Application Data/EasyAntiCheat/154/loader.log"`. These can be helpful in figuring out if EAC worked and your problem is something else. `loader.log` should show that it downloaded the `wow64_win64` version successfully. If it tries to download wine64, your prefix is not set to hide wine exports. Errors when things go wrong with EAC can be found in `gamelauncher.log`.
 
 ### You did not install apex to the default location
-This causes things to break. We do not know why. Just try to avoid this. You can use a symlink in place of the Origin Games folder to change the location of the files if you must install it somewhere else.
+This causes things to break. We do not know why. Avoid doing this. You can use a symlink in place of the Origin Games folder to change the location of the files if you must install it somewhere else.
 
 ### You installed on NTFS
 This causes things to break. Do not do this.
