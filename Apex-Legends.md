@@ -1,12 +1,13 @@
 # Installing Apex Legends in lutris
 
+0. Install lutris and a wine runner that has EAC support. See the [lutris page](https://github.com/Guy1524/wine/wiki/Lutris) page for instructions.
 1. Use the lutris Apex Legends installer (not the Origin one):
 https://lutris.net/games/apex-legends/
 2. When the lutris install script finishes, launch Origin, login and fully install Apex Legends. Do *NOT* start Apex Legends.
 3. Close Origin.
 4. Kill all wine processes
 5. Go back to lutris and go to "Apex Legends" configuration using context menu.
-5. Set `Runner Options` -> `Wine version` to a wine build that has EAC support, such as `lutris-eac-testing-5.5-5-x86_64`. See the lutris page for instructions on how to install it.
+5. Set `Runner Options` -> `Wine version` to a wine build that has EAC support, such as `lutris-eac-testing-5.5-5-x86_64`.
 5. Set `Runner Options` -> `Output debugging info` to `Inherit from Environment`
 6. Use winetricks to install `winhttp`. You right click on the "Apex Legends" in lutris, select winetricks and follow the menus to install `winhttp`.
 7. Now you may start Apex Legends.
