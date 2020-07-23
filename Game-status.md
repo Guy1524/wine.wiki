@@ -77,9 +77,9 @@ Games marked with an asterisk might need windowing mode changes via commandline 
 * Rec Room
 * SWORD ART ONLINE Alicization Lycoris
 
-# Generic list of EAC-infected games
+# Generic list of EAC games
 
-You can find a list of EAC-infected games here:
+You can find a list of EAC games here:
 
 https://levvvel.com/games-with-kernel-level-anti-cheat-software/
 
