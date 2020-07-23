@@ -19,6 +19,8 @@ To reduce initial stutter, you may download a DXVK cache file by running the fol
 
 `curl https://cdn.discordapp.com/attachments/727545817367576646/732107908472635522/r5apex.dxvk-cache > "${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex/r5apex.dxvk-cache`
 
+Note that this command assumes your Apex Legends Wineprefix is located at $HOME/Games/apex-legends. This is the default location for Lutris.
+
 It is optional. Playing few hours will usually build this cache file for you automatically. A quick way to build it is spectating other players in matches after you are eliminated.
 
 # Troubleshooting
