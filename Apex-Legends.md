@@ -14,6 +14,14 @@ https://lutris.net/games/apex-legends/
 ## General
 Wine processes related to apex sometimes stay around when you close it. This causes problems. If you have issues with it not launching or EAC getting upset, try doing `pkill -9 -f -i '(wine|Processid|\.exe)'` to kill all apex/wine related processes. This will also kill processes from unrelated prefixes.
 
+Provided that you installed things at their default locations, interesting log files can be found at `"${HOME}/Games/apex-legends/drive_c/users/richard/Application Data/EasyAntiCheat/gamelauncher.log"` and `"${HOME}/Games/apex-legends/drive_c/users/richard/Application Data/EasyAntiCheat/154/loader.log"`. These can be helpful in figuring out if EAC worked and your problem is something else. `loader.log` should show that it downloaded the `wow64_win64` version successfully. If it tries to download wine64, your prefix is not set to hide wine exports. Errors when things go wrong with EAC can be found in `gamelauncher.log`.
+
+### You did not install apex to the default location
+This causes things to break. We do not know why. Just try to avoid this. You can use a symlink in place of the Origin Games folder to change the location of the files if you must install it somewhere else.
+
+### You installed on NTFS
+This causes things to break. Do not do this.
+
 ## Error 32
 You started EAC twice on the same wineserver. Kill all wine/apex related processes and try again.
 
