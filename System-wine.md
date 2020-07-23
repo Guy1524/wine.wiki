@@ -51,7 +51,8 @@ END
 
 Do not forget to follow the advice under [General](#general).
 
-Note that you will need to repeat steps 5 and 6 every time the portage tree is updated and you want to rebuild wine-eac. A more permanent solution will be made in the future, but given the early state of things, this will sufficient for those who want to do testing.
+### rebuilding after updating the portage tree
+You will need to repeat steps 5 and 6 every time the portage tree is updated and you want to rebuild wine-eac. A more permanent solution will be made in the future, but given the early state of things, this will sufficient for those who want to do testing.
 
 ### LTO
 
