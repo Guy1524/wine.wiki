@@ -1,6 +1,7 @@
 # Installing Apex Legends in lutris
 
-0. Install lutris and a wine runner that has EAC support. See the [lutris page](https://github.com/Guy1524/wine/wiki/Lutris) page for instructions.
+First, install lutris and a wine runner that has EAC support. See the [lutris page](https://github.com/Guy1524/wine/wiki/Lutris) page for instructions. Then do the following:
+
 1. Use the lutris Apex Legends installer (not the Origin one):
 https://lutris.net/games/apex-legends/
 2. When the lutris install script finishes, launch Origin, login and fully install Apex Legends. Do *NOT* start Apex Legends.
