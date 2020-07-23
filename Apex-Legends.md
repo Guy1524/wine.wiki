@@ -23,6 +23,12 @@ If you already have a dxvk-cache file, you must remove it prior to running the w
 
 `rm "${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex/r5apex.dxvk-cache"`
 
+## Resolving poor performance
+
+Origin telemetry will update a XML file with a timestamp every second in a very inefficient way that kills performance when you have things installed on mechanical drives / slow SSDs. It can be stopped by removing write permissions. The current method for doing this is to to run `chmod -R a-w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`.
+
+Note that after doing this, you will not be able to update origin settings. If you want to make a change, you would need to reverse it by doing `chmod -R a+w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`. Also note that doing this before logged into Origin will prevent Origin from working properly. It causes a white window issue.
+
 # Troubleshooting
 
 ## General
@@ -52,12 +58,6 @@ You can generally resolve this by setting `-window -noborder -dev -novid` as you
 
 Alternatively, if you use the i3 WM, see this:
 https://github.com/lutris/docs/blob/master/Origin.md#blank-window-with-i3-wm
-
-## Poor performance
-
-Origin telemetry will update a XML file with a timestamp every second in a very inefficient way. It can be stopped by removing write permissions. The current method for doing this is to to run `chmod -R a-w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`.
-
-Note that after doing this, you will not be able to update origin settings. If you want to make a change, you would need to reverse it by doing `chmod -R a+w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`. Also note that doing this before logged into Origin will prevent Origin from working properly. It causes a white window issue.
 
 ## Some general origin tips can be found here
 https://github.com/lutris/docs/blob/master/Origin.md
