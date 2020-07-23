@@ -1,7 +1,7 @@
 # Installing the runner
 You will need a wine build with lutris support. The latest can be found here:
 
-https://drive.google.com/file/d/1n87CZmzMdJiZNHs3Fd4CfzThgde0-Vj0/view?usp=sharing
+wine-lutris-eac-testing-5.5-5 : https://drive.google.com/file/d/1n87CZmzMdJiZNHs3Fd4CfzThgde0-Vj0/view?usp=sharing
 
 You may install it by running `tar -xf /path/to/wine-lutris-eac-testing-5.5-5-x86_64.tar.xz -C "${HOME}/.local/share/lutris/runners/wine/"`. Be sure to adjust the path to the tarball in the command or it will fail. Once it is installed, you should be able to select it when configuring lutris games.
 
