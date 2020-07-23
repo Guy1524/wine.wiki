@@ -3,10 +3,12 @@
 1. Use the lutris Apex Legends installer (not the Origin one):
 https://lutris.net/games/apex-legends/
 2. When the lutris install script finishes, launch Origin, login and fully install Apex Legends. Do *NOT* start Apex Legends.
-3. Kill all wine processes.
-4. Set `Runner Options` -> `Wine version` to a wine build that has EAC support, such as `lutris-eac-testing-5.5-5-x86_64`. See the lutris page for instructions on how to install it.
+3. Close Origin.
+4. Kill all wine processes (Execute `pkill -9 -f -i '(wine|Processid|\.exe)'` to be sure).
+5. Go back to lutris and go to "Apex Legends" configuration using context menu.
+5. Set `Runner Options` -> `Wine version` to a wine build that has EAC support, such as `lutris-eac-testing-5.5-5-x86_64`. See the lutris page for instructions on how to install it.
 5. Set `Runner Options` -> `Output debugging info` to `Inherit from Environment`
-6. Use winetricks to install `winhttp`. You right click on the game, select winetricks and follow the menus to install `winhttp`.
+6. Use winetricks to install `winhttp`. You right click on the "Apex Legends" in lutris, select winetricks and follow the menus to install `winhttp`.
 7. Now you may start Apex Legends.
 
 ## Installing DXVK cache file
