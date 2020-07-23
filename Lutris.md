@@ -7,7 +7,7 @@ You may install it by running `tar -xf /path/to/wine-lutris-eac-testing-5.5-5-x8
 
 # Updating your wine prefix with the runner.
 
-You will want to run a `wineboot -u` with the appropriate WINEPREFIX and wineboot binary when switching a prefix to use this to ensure that you do not have problems. Here is an example command:
+You will want to run a `wineboot -u` with the appropriate `WINEPREFIX` and `wineboot` binary when switching a prefix to use this to ensure that you do not have problems. Here is an example command:
 
 `env WINEPREFIX="${HOME}/Games/apex-legends" "${HOME}/.local/share/lutris/runners/wine/lutris-eac-testing-5.5-5-x86_64/bin/wineboot" -u`
 
