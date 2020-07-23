@@ -29,7 +29,7 @@ First make sure you have `deb-src` (like `deb-src http://deb.debian.org/debian/ 
 
 ```
 # This will install most of the compilers, and all build dependencies (headers and libraries) for 64-bit wine.
-sudo apt build-dep wine  # This will install most of the compilers, and all build dependencies (headers and libraries) for 64-bit wine.
+sudo apt build-dep wine
 # We need some extras for 32-bit.
 sudo apt install build-essential mingw-w64 binutils-i686-linux-gnu
 sudo apt install gcc-multilib
