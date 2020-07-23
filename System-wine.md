@@ -37,6 +37,8 @@ cat << END | sudo tee -a /etc/portage/env/wine-eac.conf
 CFLAGS="-O2 -fno-stack-check"
 CXXFLAGS="${CFLAGS}"
 
+# Building without a mingw toolchain is known to be broken
+# We must tell wine to use mingw to cross compile .dll and .exe files.
 EXTRA_ECONF='--with-mingw'
 
 # You might want to use a local git repository instead of blindly pulling from the internet
