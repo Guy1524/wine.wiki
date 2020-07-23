@@ -34,6 +34,9 @@ This causes things to break. We do not know why. Just try to avoid this. You can
 ### You installed on NTFS
 This causes things to break. Do not do this.
 
+### You have manually configured symlinks or paths
+This causes things to break. Do not do this, and use default locations suggested by lutris installer and Origin for location of install.
+
 ## Error 32
 You started EAC twice on the same wineserver. Kill all wine/apex related processes and try again.
 
