@@ -49,13 +49,13 @@ Origin telemetry will update a XML file with a timestamp every second in a very 
 Note that after doing this, you will not be able to update origin settings. If you want to make a change, you would need to reverse it by doing `chmod -R a+w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`. Also note that doing this before logged into Origin will prevent Origin from working properly. It causes a white window issue.
 
 ## Error 32
-You started EAC twice on the same wineserver. Kill all wine/apex related processes and try again.
+You started EAC twice on the same wineserver. Kill all Wine / Apex Legends related processes (`pkill -9 -f -i '(wine|Processid|\.exe)'`) and try again.
 
 ## Service start with 1053 error
-Kill all wine processes (see above). Provided that everything is at the default locations from following these instructions, run `WINEPREFIX=${HOME}/Games/apex-legends ${HOME}/.local/share/lutris/runners/wine/lutris-eac-testing-5.5-5-x86_64/bin/wineboot -u`. Then try again.
+Kill all EAC / Wine processes (`pkill -9 -f -i '(wine|Processid|\.exe)'`). Provided that everything is at the default locations from following these instructions, run `WINEPREFIX=${HOME}/Games/apex-legends ${HOME}/.local/share/lutris/runners/wine/lutris-eac-testing-5.5-5-x86_64/bin/wineboot -u`. Then try again.
 
 ## EAC screen disappearing with game window not appearing
-This happens sometimes. We don't know what causes it. Kill all wine proceses and try again. Those who hit this usually get it to work after a few tries.
+This happens sometimes. We don't know what causes it. Kill all EAC / Wine processes (`pkill -9 -f -i '(wine|Processid|\.exe)'`). Then try again. Those who hit this usually get it to work after a few tries.
 
 ## Black screen
 You can generally resolve this by setting `-window -noborder -dev -novid` as your launch options in origin. Not everyone needs it.
