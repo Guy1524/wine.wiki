@@ -47,8 +47,9 @@ EGIT_OVERRIDE_REPO_WINE=https://github.com/Guy1524/wine.git
 EGIT_OVERRIDE_BRANCH_WINE=easy-anti-cheat
 END
 ```
-11. `sudo emerge app-emulation/wine-vanilla:9999`
-12. `sudo eselect wine set wine-vanilla-9999`
+11. Use the wine-eac.conf configuration on wine-vanilla: `echo 'app-emulation/wine-vanilla:9999 wine-eac.conf' | sudo tee -a /etc/portage/package.env`
+12. `sudo emerge app-emulation/wine-vanilla:9999`
+13. `sudo eselect wine set wine-vanilla-9999`
 
 Do not forget to follow the advice under [General](#general).
 
