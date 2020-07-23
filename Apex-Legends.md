@@ -23,12 +23,6 @@ If you already have a dxvk-cache file, you must remove it prior to running the w
 
 `rm "${HOME}/Games/apex-legends/drive_c/Program Files (x86)/Origin Games/Apex/r5apex.dxvk-cache"`
 
-## Resolving poor performance
-
-Origin telemetry will update a XML file with a timestamp every second in a very inefficient way that kills performance when you have things installed on mechanical drives / slow SSDs. It can be stopped by removing write permissions. The current method for doing this is to to run `chmod -R a-w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`.
-
-Note that after doing this, you will not be able to update origin settings. If you want to make a change, you would need to reverse it by doing `chmod -R a+w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`. Also note that doing this before logged into Origin will prevent Origin from working properly. It causes a white window issue.
-
 # Troubleshooting
 
 ## General
@@ -43,6 +37,12 @@ This causes things to break. We do not know why. Avoid doing this. You can use a
 
 ### You installed on NTFS
 This causes things to break. Do not do this.
+
+## Resolving poor performance
+
+Origin telemetry will update a XML file with a timestamp every second in a very inefficient way that kills performance when you have things installed on mechanical drives / slow SSDs. It can be stopped by removing write permissions. The current method for doing this is to to run `chmod -R a-w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`.
+
+Note that after doing this, you will not be able to update origin settings. If you want to make a change, you would need to reverse it by doing `chmod -R a+w "${HOME}/Games/apex-legends/drive_c/users/${USER}/Application Data/Origin"`. Also note that doing this before logged into Origin will prevent Origin from working properly. It causes a white window issue.
 
 ## Error 32
 You started EAC twice on the same wineserver. Kill all wine/apex related processes and try again.
