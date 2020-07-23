@@ -26,7 +26,11 @@ If you already have a dxvk-cache file, you must remove it prior to running the w
 # Troubleshooting
 
 ## General
-Wine processes related to Apex Legends sometimes stay around when you close it. This causes problems. If you have issues with it not launching or EAC getting upset, try doing `pkill -9 -f -i '(wine|Processid|\.exe)'` to kill all apex/wine related processes. This will also kill processes from unrelated prefixes.
+Wine processes related to Apex Legends sometimes stay around when you close it. This causes problems. If you have issues with it not launching or EAC getting upset, try doing:
+
+```pkill -9 -f -i '(wine|Processid|\.exe)'```
+
+to kill all Apex Legends / EAC / Origin / Wine related processes. This will also kill processes from unrelated prefixes.
 
 If you still experience issues, reboot your computer to really start clean with no old processes running.
 
